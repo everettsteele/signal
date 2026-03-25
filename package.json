@@ -1,0 +1,13 @@
+{
+  "name": "signal",
+  "version": "1.0.0",
+  "description": "On-demand market intelligence scanner. Point it at a topic, get back ranked opportunities.",
+  "bin": {
+    "signal": "./scan.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@notionhq/client": "^2.2.0"
+  },
+  "license": "MIT"
+}
