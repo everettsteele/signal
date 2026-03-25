@@ -1,4 +1,4 @@
-require('dotenv').config({ path: require('path').resolve(__dirname, '../../../.env.shared') });
+require('dotenv').config({ path: require('path').resolve(__dirname, '.env') });
 // Pass 2: Signal clustering — single Claude call over full corpus.
 
 const Anthropic = require('@anthropic-ai/sdk');

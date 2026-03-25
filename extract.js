@@ -1,4 +1,4 @@
-require('dotenv').config({ path: require('path').resolve(__dirname, '../../../.env.shared') });
+require('dotenv').config({ path: require('path').resolve(__dirname, '.env') });
 // Pass 1: Friction signal extraction — batches of 50 posts per Claude call.
 
 const Anthropic = require('@anthropic-ai/sdk');

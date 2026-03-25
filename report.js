@@ -1,4 +1,4 @@
-require('dotenv').config({ path: require('path').resolve(__dirname, '../../../.env.shared') });
+require('dotenv').config({ path: require('path').resolve(__dirname, '.env') });
 // Notion output — builds the Signal Report page.
 
 const Anthropic = require('@anthropic-ai/sdk');

@@ -1,4 +1,4 @@
-require('dotenv').config({ path: require('path').resolve(__dirname, '../../../.env.shared') });
+require('dotenv').config({ path: require('path').resolve(__dirname, '.env') });
 // Pass 3: Meridian filter scoring — one Claude call per cluster.
 
 const Anthropic = require('@anthropic-ai/sdk');
